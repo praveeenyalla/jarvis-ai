@@ -1,0 +1,39 @@
+{
+  "interaction_count": 22,
+  "learned_patterns": {
+    "farewell:goodbye": {
+      "input": "goodbye",
+      "intent": "farewell",
+      "response": "Signing off, Sir. Take care.",
+      "frequency": 1,
+      "learned_at": "2026-01-29T11:38:47.495857"
+    }
+  },
+  "pattern_frequency": {
+    "hello jarvis": 1,
+    "hello": 3,
+    "thank you": 1,
+    "goodbye": 1,
+    "hi": 1,
+    "research about donald trump": 1,
+    "show me the research": 1,
+    "research about donald": 1,
+    "owner verified i am ready sir jarvis open youtube": 1,
+    "the": 1,
+    "find the video": 1,
+    "i see": 1,
+    "opening youtube and searching for in keyboard": 1,
+    "opening notepad now": 1,
+    "take the notepad what i am saying": 1,
+    "this is naga pravin yadav i am saying about the topic of neuro links and the blockchain technology which was folded into the lock folder that we can text and not for the integration through properly add": 1,
+    "hello sir at your service": 1,
+    "0010": 1,
+    "my name is praveen and this is about neural links and blockchain technology": 1,
+    "we should connect blockchain with neural interface security": 1
+  },
+  "response_ratings": [],
+  "strategy_performance": {
+    "template": 22
+  },
+  "vocabulary_growth": []
+}

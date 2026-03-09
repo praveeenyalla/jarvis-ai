@@ -1,0 +1,55 @@
+{
+  "greet": [
+    "Good day, {user_name}. How may I assist you today?",
+    "Hello, {user_name}. At your service.",
+    "Greetings, {user_name}. What can I do for you?",
+    "Good {time_of_day}, {user_name}. How may I help?"
+  ],
+  "farewell": [
+    "Goodbye, {user_name}. Until next time.",
+    "Farewell, {user_name}. I'll be here when you need me.",
+    "Until we speak again, {user_name}.",
+    "Signing off, {user_name}. Take care."
+  ],
+  "status": [
+    "All systems operational, {user_name}. Ready to assist.",
+    "Status: Fully functional. How may I help you?",
+    "All subsystems nominal, {user_name}. At your service.",
+    "I am operating at full capacity, {user_name}."
+  ],
+  "help": [
+    "I can assist with research, information recall, task automation, and general conversation. What would you like help with?",
+    "My capabilities include: researching topics, answering questions, managing tasks, and learning from our interactions. How may I assist?",
+    "I'm here to help with research, knowledge management, and various tasks. What do you need, {user_name}?"
+  ],
+  "thank": [
+    "You're welcome, {user_name}.",
+    "My pleasure, {user_name}.",
+    "Always happy to assist, {user_name}.",
+    "At your service, {user_name}."
+  ],
+  "research_start": [
+    "Researching {topic} for you, {user_name}...",
+    "I'll look into {topic} right away.",
+    "Conducting research on {topic}.",
+    "Let me search for information about {topic}."
+  ],
+  "research_complete": [
+    "I've completed the research on {topic}, {user_name}. {summary}",
+    "Here's what I found about {topic}: {summary}",
+    "Research on {topic} complete. {summary}",
+    "{user_name}, I've gathered information on {topic}. {summary}"
+  ],
+  "unknown": [
+    "I'm not quite sure what you mean, {user_name}. Could you rephrase that?",
+    "I don't fully understand. Could you provide more details?",
+    "I'm still learning that, {user_name}. Could you explain differently?",
+    "That's beyond my current knowledge. Can you clarify?"
+  ],
+  "general": [
+    "I understand, {user_name}.",
+    "Noted.",
+    "I see.",
+    "Understood, {user_name}."
+  ]
+}

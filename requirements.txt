@@ -1,0 +1,29 @@
+# JARVIS AI - Python Dependencies
+# Local-first AI with optional remote OpenAI-compatible endpoint support
+
+# Web Search & Scraping
+duckduckgo-search>=4.0.0
+beautifulsoup4>=4.12.0
+requests>=2.31.0
+openai>=1.40.0
+
+# Voice & Speech
+pyttsx3>=2.90
+SpeechRecognition>=3.10.0
+# pyaudio>=0.2.13  # For microphone input (optional - requires C++ build tools)
+edge-tts>=6.1.0  # Better, more human-like TTS (Microsoft Edge)
+
+# Data & Storage
+networkx>=3.0  # For knowledge graph
+python-dotenv>=1.0.0
+
+# UI & Display
+colorama>=0.4.6
+
+# Web Dashboard (Optional)
+flask>=3.0.0
+flask-cors>=4.0.0
+
+# Utilities
+Pillow>=10.0.0
+# pygame>=2.5.0  # For audio playback - optional, will use system player if not available

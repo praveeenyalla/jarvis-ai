@@ -1,0 +1,132 @@
+{
+  "greet": {
+    "patterns": [
+      "hello",
+      "hi",
+      "hey",
+      "greetings",
+      "good morning",
+      "good evening"
+    ],
+    "keywords": [
+      "hello",
+      "hi",
+      "hey",
+      "morning",
+      "evening",
+      "greetings"
+    ],
+    "confidence_threshold": 0.6
+  },
+  "farewell": {
+    "patterns": [
+      "bye",
+      "goodbye",
+      "see you",
+      "exit",
+      "quit"
+    ],
+    "keywords": [
+      "bye",
+      "goodbye",
+      "exit",
+      "quit",
+      "later"
+    ],
+    "confidence_threshold": 0.7
+  },
+  "research": {
+    "patterns": [
+      "research",
+      "look up",
+      "find information",
+      "search for",
+      "tell me about",
+      "what is",
+      "what are"
+    ],
+    "keywords": [
+      "research",
+      "search",
+      "find",
+      "information",
+      "what",
+      "about",
+      "tell"
+    ],
+    "confidence_threshold": 0.6
+  },
+  "status": {
+    "patterns": [
+      "status",
+      "how are you",
+      "are you working",
+      "system check"
+    ],
+    "keywords": [
+      "status",
+      "working",
+      "operational",
+      "system",
+      "check"
+    ],
+    "confidence_threshold": 0.7
+  },
+  "help": {
+    "patterns": [
+      "help",
+      "what can you do",
+      "capabilities",
+      "how to"
+    ],
+    "keywords": [
+      "help",
+      "capabilities",
+      "can",
+      "do",
+      "how"
+    ],
+    "confidence_threshold": 0.7
+  },
+  "knowledge_query": {
+    "patterns": [
+      "remember",
+      "recall",
+      "what did we talk about",
+      "previous conversation"
+    ],
+    "keywords": [
+      "remember",
+      "recall",
+      "previous",
+      "talked",
+      "conversation"
+    ],
+    "confidence_threshold": 0.6
+  },
+  "thank": {
+    "patterns": [
+      "thank you",
+      "thanks",
+      "appreciate"
+    ],
+    "keywords": [
+      "thank",
+      "thanks",
+      "appreciate"
+    ],
+    "confidence_threshold": 0.8
+  },
+  "weather_query": {
+    "patterns": [
+      "what's the weather"
+    ],
+    "keywords": [
+      "what",
+      "s",
+      "the",
+      "weather"
+    ],
+    "confidence_threshold": 0.6
+  }
+}

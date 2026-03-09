@@ -1,0 +1,30 @@
+# Python cache and bytecode
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment secrets
+.env
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Logs and runtime artifacts
+logs/
+*.log
+
+# Project runtime data (keep source JSON templates under data/ai/)
+data/jarvis_memory.db
+data/owner_auth_state.json
+data/task_notebook.md
+data/unified_memory_report.json
+data/unified_memory_report.md
+data/knowledge_graph.json
+data/notes/
